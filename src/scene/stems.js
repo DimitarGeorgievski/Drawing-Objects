@@ -1,6 +1,6 @@
 import { Assets, Container, Rectangle, Sprite, Texture } from "pixi.js";
 
-const STEM_SHEET_PATH = "/public/assets/flowers/stems-sprites.png";
+const STEM_SHEET_PATH = "/assets/flowers/stems-sprites.png"
 
 const STEM_VARIANTS = [
   { x: 59, y: 50, width: 158, height: 675 },

@@ -1,6 +1,6 @@
 import { Assets, Container, Rectangle, Sprite, Texture } from "pixi.js";
 
-const SPRITE_SHEET_PATH = "public/assets/flowers/flower-sprites.png";
+const SPRITE_SHEET_PATH = "/assets/flowers/flower-sprites.png";
 
 const SPRITE_WIDTH = 384;
 const SPRITE_HEIGHT = 512;
